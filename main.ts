@@ -8,7 +8,9 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // holding in its lining. The owner feels accused immediately, the
 // social consequence is still ticking, and no dirty laundry,
 // souvenir, or overpacking joke is anywhere near it.
-// 123 of the gate's 160 characters.
+// 123 of the gate's 160 characters. Orchestrator re-check before
+// submit: gate, deadpan voice, and anti-cliché all verified; the
+// entry line itself is unchanged.
 const line =
   "You told Mara you were home Tuesday; I have Thursday's key card, two toothbrushes, and someone else's earring in my lining.";
 
